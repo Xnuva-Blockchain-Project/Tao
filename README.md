@@ -1,4 +1,10 @@
-# TaoCoin Revival — Current Maintained Network
+# TaoCoin Revival — Legacy Source and Current Network
+
+## Legacy source freeze — 3 December 2026
+
+**Active development has moved to [Denzuve Profundus](https://github.com/Xnuva-Blockchain-Project/Denzuve/tree/development/denzuve-profundus).** The entire Tao repository, including TaoCoin Revival, is designated for read-only archival. The original TaoCoin source, Revival source, historical branches and tags remain preserved here. This is a repository transition only; the current Revival network, wallets, balances, mining and treasury operations continue under existing consensus until separately qualified production activation.
+
+Verified Denzuve ancestors: original 2017 baseline `4bb48ef74d3581ed3ee9a6c7300b83010e972d4c`; Tao Revival `74216f33f634f5dde37e96805c72c63c181c52df`. The pre-freeze default branch checkpoint `229e3520fb718e3f1f8ce783e22ff556727f9a37` is retained in this repository; its ancestry in Denzuve has not been established. Historical usage instructions below apply to legacy/Revival software, not an announcement of Profundus production readiness.
 
 ## Roman heritage rebrand — 25 November 2026
 
